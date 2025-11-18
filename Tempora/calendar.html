@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cronometru cu variabile</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: #fff;
+        flex-direction: column;
+      }
+      .time {
+        font-size: 3rem;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="time" id="display">00:00:00</div>
+
+    <script>
+      let start = '0';
+      let brake = '0';
+      let stop = '0';
+
+      let seconds = 0;
+      let timer = null;
+
+      function formatTime(sec) {
+        let h = Math.floor(sec / 3600);
+        let m = Math.floor((sec % 3600) / 60);
+        let s = sec % 60;
+        return [h, m, s].map((v) => String(v).padStart(2, "0")).join(":");
+      }
+
+      function updateDisplay() {
+        document.getElementById("display").textContent = formatTime(seconds);
+      }
+
+      function checkState() {
+        if (start === 1 && stop === 0) {
+          if (brake === 0 && timer === null) {
+            timer = setInterval(() => {
+              seconds++;
+              updateDisplay();
+            }, 1000);
+          } else if (brake === 1 && timer !== null) {
+            clearInterval(timer);
+            timer = null;
+          }
+        } else if (stop === 1 && timer !== null) {
+          clearInterval(timer);
+          timer = null;
+        }
+      }
+      setInterval(checkState, 200);
+    </script>
+  </body>
+</html>

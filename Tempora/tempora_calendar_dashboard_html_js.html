@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang='ro'>
+<head>
+  <meta charset='UTF-8' />
+  <meta name='viewport' content='width=device-width,initial-scale=1.0' />
+  <title>Cronometru</title>
+  <style>
+    html{overflow:hidden}
+    body{
+      font-family: Arial, sans-serif;
+      display:flex; flex-direction:column;
+      align-items:center; justify-content:center;
+      height:100vh; background:#fff;
+    }
+    .time{font-size:3rem;font-weight:bold;color:black;transition:color .3s}
+    .time.running{color:red}
+  </style>
+</head>
+<body>
+  <div class='time' id='display'>00:00:00</div>
+
+  <script>
+    const LS_KEY = 'fm.timer.v1';
+
+    function fmTimestamp(d = new Date()){
+      const z = n => String(n).padStart(2,'0');
+      return `${d.getFullYear()}-${z(d.getMonth()+1)}-${z(d.getDate())} ${z(d.getHours())}:${z(d.getMinutes())}:${z(d.getSeconds())}`;
+    }
+
+    function loadState(){
+      try{
+        const raw = localStorage.getItem(LS_KEY);
+        if(!raw) return { state:'stopped', elapsedSec:0, startedAt:null, lastActionTS: fmTimestamp() };
+        const s = JSON.parse(raw);
+        return {
+          state: s.state ?? 'stopped',
+          elapsedSec: Number(s.elapsedSec ?? 0),
+          startedAt: s.startedAt ?? null,
+          lastActionTS: s.lastActionTS ?? fmTimestamp()
+        };
+      }catch(e){
+        return { state:'stopped', elapsedSec:0, startedAt:null, lastActionTS: fmTimestamp() };
+      }
+    }
+
+    function saveState(s){
+      s.lastActionTS = fmTimestamp();
+      localStorage.setItem(LS_KEY, JSON.stringify(s));
+      return s;
+    }
+
+    function formatTime(sec){
+      sec = Math.max(0, Math.floor(sec));
+      const h = Math.floor(sec/3600);
+      const m = Math.floor((sec%3600)/60);
+      const s = sec%60;
+      return [h,m,s].map(v=>String(v).padStart(2,'0')).join(':');
+    }
+
+    function nowSec(){ return Math.floor(Date.now()/1000); }
+
+    let state = loadState();
+    let intervalId = null;
+
+    function currentElapsed(){
+      if(state.state === 'running' && state.startedAt){
+        return state.elapsedSec + (nowSec() - state.startedAt);
+      }
+      return state.elapsedSec;
+    }
+
+    function render(){
+      const el = document.getElementById('display');
+      el.textContent = formatTime(currentElapsed());
+      if(state.state === 'running'){ el.classList.add('running'); }
+      else{ el.classList.remove('running'); }
+    }
+
+    function tick(){ render(); }
+
+    function startInterval(){
+      if(intervalId === null){ intervalId = setInterval(tick, 1000); }
+    }
+    function stopInterval(){
+      if(intervalId !== null){ clearInterval(intervalId); intervalId = null; }
+    }
+
+    window.startTimer = function(){
+      if(state.state !== 'running'){
+        state.startedAt = nowSec();
+        state.state = 'running';
+        saveState(state);
+        startInterval();
+        tick();
+      }
+      return getStatus();
+    };
+
+    window.pauseTimer = function(){
+      if(state.state === 'running' && state.startedAt){
+        state.elapsedSec = state.elapsedSec + (nowSec() - state.startedAt);
+        state.startedAt = null;
+        state.state = 'paused';
+        saveState(state);
+        stopInterval();
+        render();
+      }
+      return getStatus();
+    };
+
+    window.stopTimer = function(){
+      if(state.state === 'running' && state.startedAt){
+        state.elapsedSec = state.elapsedSec + (nowSec() - state.startedAt);
+        state.startedAt = null;
+      }
+      state.state = 'stopped';
+      saveState(state);
+      stopInterval();
+      render();
+      return getStatus();
+    };
+
+    window.resetTimer = function(){
+      state.elapsedSec = 0;
+      state.startedAt = null;
+      state.state = 'stopped';
+      saveState(state);
+      stopInterval();
+      render();
+      return getStatus();
+    };
+
+    window.getStatus = function(){
+      return {
+        state: state.state,
+        elapsedSec: currentElapsed(),
+        fmTimestamp: state.lastActionTS,
+        display: formatTime(currentElapsed())
+      };
+    };
+
+    (function init(){
+      if(state.state === 'running' && state.startedAt){ startInterval(); } else { stopInterval(); }
+      render();
+    })();
+  </script>
+</body>
+</html>

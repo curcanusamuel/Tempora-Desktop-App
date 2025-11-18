@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tempora – Sidebar</title>
+    <style>
+      :root {
+        --bg: #0b0b0f;
+        --side1: #121217;
+        --side2: #0f0f14;
+        --text: #f1f1f5;
+        --muted: #bfc0c9;
+        --brand: #a020f0; /* violet */
+        --hover: #191a22;
+        --pill: #171823;
+        --brd: #20212b;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        height: 100%;
+      }
+      body {
+        margin: 0;
+        background: #000;
+        font-family: Helvetica, Arial, system-ui, sans-serif;
+        display: flex;
+      }
+
+      .sidebar {
+        width: 300px;
+        min-height: 100%;
+        background: #000;
+        padding: 14px 10px;
+      }
+      .menu {
+        list-style: none;
+        margin: 0;
+        padding: 6px 6px;
+      }
+      .item {
+        margin: 6px 0;
+      }
+      .btn {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        border: 0;
+        background: transparent;
+        color: var(--text);
+        font-size: 22px;
+        padding: 10px 12px;
+        border-radius: 12px;
+        cursor: pointer;
+      }
+      .btn:hover {
+        background: var(--hover);
+      }
+      .btn[aria-expanded="true"] + .submenu {
+        grid-template-rows: 1fr;
+      }
+      .btn.active {
+        background: var(--pill);
+        color: var(--brand);
+      }
+      .btn.active svg {
+        stroke: var(--brand);
+      }
+
+      .icon {
+        width: 22px;
+        height: 22px;
+        stroke: #e6e6ec;
+        stroke-width: 2;
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .submenu {
+        display: grid;
+        grid-template-rows: 0fr;
+        transition: grid-template-rows 0.24s ease;
+        overflow: hidden;
+        padding-left: 40px;
+      }
+      .submenu > div {
+        overflow: hidden;
+      }
+      .submenu a {
+        display: block;
+        padding: 8px 0;
+        color: var(--muted);
+        text-decoration: none;
+        font-size: 18px;
+      }
+      .submenu a:hover {
+        color: var(--text);
+      }
+    </style>
+  </head>
+  <body>
+    <aside class="sidebar" aria-label="Meniu">
+      <ul class="menu" id="menu"></ul>
+    </aside>
+
+    <script>
+      const DATA = [
+        {
+          id: "dashboard",
+          label: "Dashboard",
+          icon: "home",
+          active: false,
+          children: ["Calendar", "Overview", "Reminders"],
+        },
+        {
+          id: "timetrack",
+          label: "Time Tracking",
+          icon: "clock",
+          active: true,
+          children: ["Hours Worked", "Breaks", "Productivity"],
+        },
+        {
+          id: "clients",
+          label: "Clients",
+          icon: "clock",
+          active: false,
+          children: ["Client List", "Project Tracking", "Invoices / Billing"],
+        },
+        {
+          id: "users",
+          label: "Users",
+          icon: "user",
+          active: false,
+          children: ["My Profile", "Team Management"],
+        },
+        {
+          id: "reports",
+          label: "Reports",
+          icon: "bars",
+          active: false,
+          children: ["Productivity", "Time Usage"],
+        },
+        {
+          id: "settings",
+          label: "Settings",
+          icon: "gear",
+          active: false,
+          children: ["Account Settings", "Notifications"],
+        },
+      ];
+
+      const ICONS = {
+        home: `<path d="M3 10.5 12 3l9 7.5"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/>`,
+        clock: `<circle cx="12" cy="12" r="9"/><path d="M12 7v6l4 2"/>`,
+        user: `<path d="M20 21a8 8 0 1 0-16 0"/><circle cx="12" cy="8" r="4"/>`,
+        bars: `<path d="M4 6h16M4 12h12M4 18h8"/>`,
+        gear: `<path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.07a1.65 1.65 0 0 0-1-1.5 1.65 1.65 0 0 0-1.82.32l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.07a1.65 1.65 0 0 0 1.5-1 1.65 1.65 0 0 0-.32-1.82l-.06-.06A2 2 0 1 1 7.02 3.4l.06.06c.49.49 1.2.64 1.82.33A1.65 1.65 0 0 0 10.4 2.3V2a2 2 0 1 1 4 0v.07c0 .67.39 1.28 1 1.58.62.31 1.33.16 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06c-.49.49-.64 1.2-.33 1.82.3.61.91 1 1.58 1H22a2 2 0 1 1 0 4h-.07c-.67 0-1.28.39-1.58 1Z"/>`,
+      };
+
+      const menu = document.getElementById("menu");
+
+      DATA.forEach((section) => {
+        const li = document.createElement("li");
+        li.className = "item";
+
+        const btn = document.createElement("button");
+        btn.className = "btn" + (section.active ? " active" : "");
+        btn.setAttribute("aria-expanded", "false");
+        btn.setAttribute("aria-controls", section.id + "-sub");
+
+        btn.innerHTML = `
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">${
+        ICONS[section.icon] || ""
+      }</svg>
+      <span>${section.label}</span>
+    `;
+
+        const sub = document.createElement("div");
+        sub.className = "submenu";
+        sub.id = section.id + "-sub";
+        sub.innerHTML = `<div>${section.children
+          .map((c) => `<a href="#">${c}</a>`)
+          .join("")}</div>`;
+
+        li.append(btn, sub);
+        menu.append(li);
+
+        // Toggle collapse/accordion
+        btn.addEventListener("click", () => {
+          const open = btn.getAttribute("aria-expanded") === "true";
+          // accordion: închide altele
+          document
+            .querySelectorAll('.btn[aria-expanded="true"]')
+            .forEach((b) => {
+              if (b !== btn) {
+                b.setAttribute("aria-expanded", "false");
+                document.getElementById(
+                  b.getAttribute("aria-controls")
+                ).style.gridTemplateRows = "0fr";
+              }
+            });
+          btn.setAttribute("aria-expanded", String(!open));
+          sub.style.gridTemplateRows = !open ? "1fr" : "0fr";
+          // active look
+          document
+            .querySelectorAll(".btn")
+            .forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+        });
+
+        // fă „Time Tracking” activ vizual și deschis la load
+        if (section.active) {
+          btn.click();
+        }
+      });
+    </script>
+  </body>
+</html>

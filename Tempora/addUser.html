@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tempora — Add User</title>
+  <style>
+    /* ===== Tempora Brand ===== */
+    :root{
+      --tp-primary:#A020F0;   /* mov */
+      --tp-accent:#FF6F61;    /* coral */
+      --tp-deep:#2E1A47;      /* fundal închis */
+      --tp-pastel:#CDB4DB;    /* pastel */
+      --tp-neon:#D500FD;      /* highlight */
+      --tp-bg:#0c0a11;        /* canvas întunecat */
+      --tp-text:#F5F6F9;
+      --tp-muted:#a8a8b3;
+      --tp-border:rgba(255,255,255,.12);
+      --radius:14px;
+      --shadow:0 12px 30px rgba(0,0,0,.35);
+      --focus:0 0 0 3px rgba(160,32,240,.35);
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background: radial-gradient(1200px 600px at 10% -10%, rgba(213,0,253,.14), transparent 60%),
+                  radial-gradient(1200px 600px at 110% 110%, rgba(255,111,97,.12), transparent 60%),
+                  var(--tp-bg);
+      color:var(--tp-text);
+      font-family: Helvetica, Arial, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", sans-serif;
+      display:flex; align-items:center; justify-content:center; padding:32px;
+    }
+
+    .card{
+      width:100%; max-width:840px;
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:1px solid var(--tp-border);
+      border-radius:24px; box-shadow:var(--shadow);
+      backdrop-filter: blur(8px);
+    }
+
+    .header{
+      padding:28px 28px 12px;
+      border-bottom:1px solid var(--tp-border);
+      display:flex; align-items:center; gap:12px;
+    }
+    .logo{
+      width:36px;height:36px;border-radius:10px;
+      background: conic-gradient(from 210deg, var(--tp-primary), var(--tp-neon), var(--tp-accent));
+      box-shadow:0 0 0 3px rgba(255,255,255,.05), 0 6px 18px rgba(160,32,240,.35);
+    }
+    .title{
+      font-weight:800;font-size:22px;letter-spacing:.2px;
+    }
+    .subtitle{color:var(--tp-muted); font-size:12px}
+
+    form{padding:24px 28px 8px}
+    .grid{
+      display:grid; gap:18px;
+      grid-template-columns: repeat(12, 1fr);
+    }
+
+    .field{grid-column: span 6}
+    .field.full{grid-column: 1 / -1}
+    .field.third{grid-column: span 4}
+    .field.half{grid-column: span 6}
+
+    label{
+      display:block; margin:0 0 8px; font-weight:700; font-size:13px; color:#fff;
+    }
+    .control{
+      width:100%; padding:12px 14px; border-radius:12px;
+      border:1px solid var(--tp-border); background:#0f0d17; color:#fff;
+      outline:none; transition:.2s border-color,.2s box-shadow,.2s background;
+    }
+    .control::placeholder{color:#7e7e8c}
+    .control:focus{border-color:var(--tp-primary); box-shadow:var(--focus)}
+    select.control{appearance:none; background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>'); background-repeat:no-repeat; background-position:right 12px center; padding-right:38px}
+    .row{display:flex; gap:12px; align-items:center}
+
+    .help{font-size:12px; color:var(--tp-muted); margin-top:6px}
+
+    .divider{height:1px;background:var(--tp-border); margin:18px 0}
+
+    /* ===== Buttons ===== */
+    .actions{
+      display:flex; gap:12px; justify-content:flex-end; padding:16px 28px 28px;
+      border-top:1px solid var(--tp-border)
+    }
+    .btn{
+      font-weight:800; letter-spacing:.3px; font-size:15px;
+      padding:12px 22px; border-radius:12px; border:none; cursor:pointer;
+      transition:.25s transform,.25s box-shadow,.25s background,.25s color;
+      display:inline-flex; align-items:center; gap:10px;
+    }
+    .btn:active{ transform: translateY(1px) }
+
+    .btn-primary{
+      color:#fff; background: linear-gradient(180deg, var(--tp-primary), #7d16bd);
+      box-shadow: 0 6px 18px rgba(160,32,240,.45);
+    }
+    .btn-primary:hover{ background: linear-gradient(180deg, #7d16bd, var(--tp-primary)) }
+
+    .btn-secondary{
+      color:var(--tp-primary); background:transparent; border:2px solid var(--tp-primary);
+    }
+    .btn-secondary:hover{ background:var(--tp-pastel); color:#241330 }
+
+    .btn-accent{
+      color:#fff; background: var(--tp-accent);
+      box-shadow: 0 6px 18px rgba(255,111,97,.35);
+    }
+    .btn-accent:hover{ filter:brightness(.95) }
+
+    /* ===== Utility ===== */
+    .hidden{display:none !important}
+
+    /* Responsive */
+    @media (max-width: 780px){
+      .field, .field.full, .field.third, .field.half { grid-column: 1 / -1 }
+    }
+  </style>
+</head>
+<body>
+  <div class="card" role="region" aria-labelledby="form-title">
+    <div class="header">
+      <div class="logo" aria-hidden="true"></div>
+      <div>
+        <div id="form-title" class="title">Add User</div>
+        <div class="subtitle">Completează detaliile utilizatorului</div>
+      </div>
+    </div>
+
+    <form id="userForm" novalidate>
+      <div class="grid">
+        <div class="field half">
+          <label for="name">Name</label>
+          <input id="name" name="name" class="control" placeholder="Ex. SC Exemplu SRL / Popescu Ion" required />
+        </div>
+
+        <div class="field half">
+          <label for="type">Type</label>
+          <select id="type" name="type" class="control" required>
+            <option value="" selected>— Selectează —</option>
+            <option value="juridica">Persoană juridică</option>
+            <option value="fizica">Persoană fizică</option>
+          </select>
+          <div class="help">Alege tipul pentru a afișa câmpurile specifice</div>
+        </div>
+
+        <!-- Apar doar pentru PJ -->
+        <div class="field third hidden" data-for="juridica">
+          <label for="cui">C.U.I.</label>
+          <input id="cui" name="cui" class="control" placeholder="RO12345678" />
+        </div>
+        <div class="field third hidden" data-for="juridica">
+          <label for="regcom">RegCom</label>
+          <input id="regcom" name="regcom" class="control" placeholder="J00/0000/2025" />
+        </div>
+
+        <!-- Apare doar pentru PF -->
+        <div class="field third hidden" data-for="fizica">
+          <label for="cnp">CNP</label>
+          <input id="cnp" name="cnp" class="control" placeholder="13 cifre" maxlength="13" />
+        </div>
+
+        <div class="field half">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" class="control" placeholder="nume@domeniu.com" />
+        </div>
+
+        <div class="field half">
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" class="control" placeholder="+40 7xx xxx xxx" />
+        </div>
+
+        <div class="field half">
+          <label for="iban">IBAN</label>
+          <input id="iban" name="iban" class="control" placeholder="RO49 AAAA 1B31 0075 9384 0000" />
+        </div>
+
+        <div class="field half">
+          <label for="bank">Bank</label>
+          <input id="bank" name="bank" class="control" placeholder="Banca / Sucursala" />
+        </div>
+
+        <div class="field full">
+          <div class="row">
+            <input type="checkbox" id="isInternational" name="isInternational" />
+            <label for="isInternational" style="margin:0;font-weight:600;">Is_International</label>
+          </div>
+          <div class="help">Bifează dacă utilizatorul este internațional (IBAN/BANK pot varia).</div>
+        </div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="actions">
+        <button type="button" class="btn btn-secondary" id="cancelBtn">Cancel</button>
+        <button type="submit" class="btn btn-primary" id="saveBtn">Save</button>
+      </div>
+    </form>
+  </div>
+
+  <script>
+    // --- Helpers
+    const $ = (s, r = document) => r.querySelector(s);
+    const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+
+    const typeEl = $('#type');
+    const form = $('#userForm');
+    const cancelBtn = $('#cancelBtn');
+
+    function updateConditionalFields() {
+      const val = typeEl.value;
+      // ascunde tot ce are data-for
+      $$('[data-for]').forEach(el => el.classList.add('hidden'));
+      if (val) {
+        $$(`[data-for="${val}"]`).forEach(el => el.classList.remove('hidden'));
+      }
+      // setează required corect
+      $('#cui')?.toggleAttribute('required', val === 'juridica');
+      $('#regcom')?.toggleAttribute('required', val === 'juridica');
+      $('#cnp')?.toggleAttribute('required', val === 'fizica');
+    }
+
+    typeEl.addEventListener('change', updateConditionalFields);
+    updateConditionalFields();
+
+    // Formatări simple
+    $('#iban').addEventListener('input', (e) => {
+      e.target.value = e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,'').replace(/(.{4})/g,'$1 ').trim();
+    });
+
+    // Cancel = reset form + mic feedback
+    cancelBtn.addEventListener('click', () => {
+      form.reset();
+      updateConditionalFields();
+      toast('Formularul a fost resetat.');
+    });
+
+    // Save = validare + colectare date (exemplu)
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        toast('Verifică câmpurile evidențiate.', 'warn');
+        return;
+      }
+      const data = Object.fromEntries(new FormData(form).entries());
+      console.log('Payload:', data); // aici trimiți către backend-ul tău
+      toast('User salvat cu succes!');
+      form.reset(); updateConditionalFields();
+    });
+
+    // Mic toast în stil Tempora
+    function toast(msg, type='ok'){
+      const t = document.createElement('div');
+      t.textContent = msg;
+      t.style.position='fixed';
+      t.style.right='22px';
+      t.style.bottom='22px';
+      t.style.padding='12px 16px';
+      t.style.borderRadius='12px';
+      t.style.color='#fff';
+      t.style.fontWeight='800';
+      t.style.letterSpacing='.3px';
+      t.style.boxShadow='0 8px 24px rgba(0,0,0,.35)';
+      t.style.zIndex='9999';
+      t.style.background = type==='ok'
+        ? 'linear-gradient(180deg, var(--tp-primary), #7d16bd)'
+        : 'linear-gradient(180deg, var(--tp-accent), #d9534f)';
+      document.body.appendChild(t);
+      setTimeout(()=>{ t.style.opacity='0'; t.style.transition='opacity .4s'; }, 1800);
+      setTimeout(()=> t.remove(), 2300);
+    }
+  </script>
+</body>
+</html>

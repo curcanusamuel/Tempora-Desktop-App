@@ -1,0 +1,353 @@
+﻿Timestamp	Filename	Error	Message
+2025-08-19 14:42:09.085 +0300	TemporaApp.fmp12	0	Import operations started
+2025-08-19 14:42:09.104 +0300	TemporaApp.fmp12	0	Import of tables from clipboard started
+2025-08-19 14:42:09.117 +0300	Clients::C.U.I.::Field	10	Attribute “name” missing.
+2025-08-19 14:42:09.117 +0300	Clients::TotalPaid	106	Table referred to in the calculation “If ( Clients|Invoices_Paid::ZS_Total = "" ; 0 ; Clients|Invoices_Paid::ZS_Total )” is missing.
+2025-08-19 14:42:09.117 +0300	Clients::TotalUnpaid	106	Table referred to in the calculation “If ( Clients|Invoices_Unpaid::ZS_Total = "" ; 0 ; Clients|Invoices_Unpaid::ZS_Total )” is missing.
+2025-08-19 14:42:09.133 +0300	Clients	0	fields imported : 25
+2025-08-19 14:42:09.133 +0300	TemporaApp.fmp12	0	tables imported : 1
+2025-08-19 14:42:09.133 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-19 14:42:21.385 +0300	TemporaApp.fmp12	0	Import operations committed
+2025-08-19 14:42:21.385 +0300	TemporaApp.fmp12	0	==================================================================
+2025-08-19 23:59:14.368 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-19 23:59:14.368 +0300	NAV - Modular go to	0	script steps imported : 1
+2025-08-19 23:59:14.368 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-20 20:39:25.449 +0300	TemporaApp.fmp12	0	Import operations started
+2025-08-20 20:39:25.465 +0300	TemporaApp.fmp12	0	Import of fields from clipboard started
+2025-08-20 20:39:25.477 +0300	UTL::C.U.I.::Field	10	Attribute “name” missing.
+2025-08-20 20:39:25.481 +0300	UTL	0	fields imported : 11
+2025-08-20 20:39:25.481 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-20 20:41:04.927 +0300	TemporaApp.fmp12	0	Import operations committed
+2025-08-20 20:41:04.927 +0300	TemporaApp.fmp12	0	==================================================================
+2025-08-22 11:35:17.840 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 11:35:17.847 +0300	USR - Create User Record::13::Perform Script	104	Script “PCR - Patient Data Verification” missing.
+2025-08-22 11:35:17.850 +0300	USR - Create User Record::26::Set Field	102	Field referred to in the calculation “UTL::NumePacient_GT” is missing.
+2025-08-22 11:35:17.851 +0300	USR - Create User Record::26::Set Field	102	Field “Nume” missing.
+2025-08-22 11:35:17.852 +0300	USR - Create User Record::27::Set Field	102	Field referred to in the calculation “UTL::PrenumePacient_GT” is missing.
+2025-08-22 11:35:17.853 +0300	USR - Create User Record::27::Set Field	102	Field “Prenume” missing.
+2025-08-22 11:35:17.854 +0300	USR - Create User Record::28::Set Field	102	Field referred to in the calculation “UTL::TipAct_GT” is missing.
+2025-08-22 11:35:17.854 +0300	USR - Create User Record::28::Set Field	102	Field “TipAct” missing.
+2025-08-22 11:35:17.856 +0300	USR - Create User Record::29::If	102	Field referred to in the calculation “UTL::TipAct_GT="Pasaport"” is missing.
+2025-08-22 11:35:17.857 +0300	USR - Create User Record::30::Set Field	102	Field “CNP” missing.
+2025-08-22 11:35:17.858 +0300	USR - Create User Record::31::Set Field	102	Field referred to in the calculation “UTL::DataNasterePasaport_GD” is missing.
+2025-08-22 11:35:17.858 +0300	USR - Create User Record::31::Set Field	102	Field “DataNasterePasaport” missing.
+2025-08-22 11:35:17.859 +0300	USR - Create User Record::32::Set Field	102	Field referred to in the calculation “UTL::SexPasaport_GT” is missing.
+2025-08-22 11:35:17.861 +0300	USR - Create User Record::32::Set Field	102	Field “SexPasaport” missing.
+2025-08-22 11:35:17.862 +0300	USR - Create User Record::34::Set Field	102	Field “CNP” missing.
+2025-08-22 11:35:17.862 +0300	USR - Create User Record::36::If	102	Field referred to in the calculation “UTL::TipAct_GT="B.I" or UTL::TipAct_GT="C.I"” is missing.
+2025-08-22 11:35:17.863 +0300	USR - Create User Record::37::Set Field	102	Field referred to in the calculation “UTL::SerieBuletin_GT” is missing.
+2025-08-22 11:35:17.864 +0300	USR - Create User Record::37::Set Field	102	Field “SerieBuletin” missing.
+2025-08-22 11:35:17.866 +0300	USR - Create User Record::39::Set Field	102	Field “SerieBuletin” missing.
+2025-08-22 11:35:17.867 +0300	USR - Create User Record::41::Set Field	102	Field referred to in the calculation “UTL::NumarDocumentBuletin_GT” is missing.
+2025-08-22 11:35:17.867 +0300	USR - Create User Record::41::Set Field	102	Field “NumarDocumentBuletin” missing.
+2025-08-22 11:35:17.868 +0300	USR - Create User Record::43::Set Field	102	Field referred to in the calculation “UTL::ActEliberat_GT” is missing.
+2025-08-22 11:35:17.869 +0300	USR - Create User Record::43::Set Field	102	Field “ActEliberat” missing.
+2025-08-22 11:35:17.870 +0300	USR - Create User Record::44::Set Field	102	Field referred to in the calculation “UTL::Valabilitate_GD” is missing.
+2025-08-22 11:35:17.871 +0300	USR - Create User Record::44::Set Field	102	Field “Valabilitate” missing.
+2025-08-22 11:35:17.871 +0300	USR - Create User Record::45::Set Field	102	Field referred to in the calculation “UTL::Cetatenie_GT” is missing.
+2025-08-22 11:35:17.872 +0300	USR - Create User Record::45::Set Field	102	Field “Cetatenie” missing.
+2025-08-22 11:35:17.873 +0300	USR - Create User Record::46::Set Field	102	Field referred to in the calculation “UTL::Educatie_GT” is missing.
+2025-08-22 11:35:17.873 +0300	USR - Create User Record::46::Set Field	102	Field “Educatie” missing.
+2025-08-22 11:35:17.875 +0300	USR - Create User Record::47::Set Field	102	Field referred to in the calculation “UTL::Ocupatie_GT” is missing.
+2025-08-22 11:35:17.876 +0300	USR - Create User Record::47::Set Field	102	Field “Ocupatie” missing.
+2025-08-22 11:35:17.876 +0300	USR - Create User Record::48::Set Field	102	Field referred to in the calculation “UTL::Data prezentare_GD” is missing.
+2025-08-22 11:35:17.877 +0300	USR - Create User Record::48::Set Field	102	Field “Data prezentare” missing.
+2025-08-22 11:35:17.878 +0300	USR - Create User Record::49::Set Field	102	Field referred to in the calculation “UTL::PozaPacient_GC” is missing.
+2025-08-22 11:35:17.878 +0300	USR - Create User Record::49::Set Field	102	Field “Poza” missing.
+2025-08-22 11:35:17.879 +0300	USR - Create User Record::50::Set Field	102	Field referred to in the calculation “UTL::DetaliiSuplimentarePacient_GT” is missing.
+2025-08-22 11:35:17.880 +0300	USR - Create User Record::50::Set Field	102	Field “DetaliiSuplimentare” missing.
+2025-08-22 11:35:17.881 +0300	USR - Create User Record::51::Set Field	102	Field “Email” missing.
+2025-08-22 11:35:17.881 +0300	USR - Create User Record::52::Set Field	102	Field “Phone” missing.
+2025-08-22 11:35:17.882 +0300	USR - Create User Record::53::Set Field	102	Field referred to in the calculation “UTL::LocalitatePacient_GT” is missing.
+2025-08-22 11:35:17.883 +0300	USR - Create User Record::53::Set Field	102	Field “Localitate” missing.
+2025-08-22 11:35:17.884 +0300	USR - Create User Record::54::Set Field	102	Field referred to in the calculation “UTL::JudetPacient_GT” is missing.
+2025-08-22 11:35:17.884 +0300	USR - Create User Record::54::Set Field	102	Field “Judet” missing.
+2025-08-22 11:35:17.885 +0300	USR - Create User Record::55::Set Field	102	Field referred to in the calculation “UTL::Strada_GT” is missing.
+2025-08-22 11:35:17.886 +0300	USR - Create User Record::55::Set Field	102	Field “Strada” missing.
+2025-08-22 11:35:17.887 +0300	USR - Create User Record::56::Set Field	102	Field referred to in the calculation “UTL::Bloc_GT” is missing.
+2025-08-22 11:35:17.888 +0300	USR - Create User Record::56::Set Field	102	Field “Bloc” missing.
+2025-08-22 11:35:17.889 +0300	USR - Create User Record::57::Set Field	102	Field referred to in the calculation “UTL::Apartament_GT” is missing.
+2025-08-22 11:35:17.890 +0300	USR - Create User Record::57::Set Field	102	Field “Apartament” missing.
+2025-08-22 11:35:17.890 +0300	USR - Create User Record::58::Set Field	102	Field referred to in the calculation “UTL::JudetMedicFamilie_GT” is missing.
+2025-08-22 11:35:17.891 +0300	USR - Create User Record::58::Set Field	102	Field “JudetMedicFamilie” missing.
+2025-08-22 11:35:17.892 +0300	USR - Create User Record::59::Set Field	102	Field referred to in the calculation “UTL::LocalitateMedicFamilie_GT” is missing.
+2025-08-22 11:35:17.893 +0300	USR - Create User Record::59::Set Field	102	Field “LocalitateMedicFamilie” missing.
+2025-08-22 11:35:17.894 +0300	USR - Create User Record::60::Set Field	102	Field referred to in the calculation “UTL::NumeMedicFamilie_GT” is missing.
+2025-08-22 11:35:17.895 +0300	USR - Create User Record::60::Set Field	102	Field “NumeMedicFamilie” missing.
+2025-08-22 11:35:17.895 +0300	USR - Create User Record	0	script steps imported : 64
+2025-08-22 11:35:17.896 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 11:42:22.851 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 11:42:22.867 +0300	USR - Verify Data	0	script steps imported : 18
+2025-08-22 11:42:22.869 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 11:43:54.395 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 11:43:54.406 +0300	USR - Verify Data	3703	Unknown Error: <unknown>.
+2025-08-22 11:43:54.407 +0300	USR - Verify Data	0	script steps imported : 1
+2025-08-22 11:43:54.408 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 11:45:56.011 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 11:45:56.012 +0300	USR - Verify Data	0	script steps imported : 1
+2025-08-22 11:45:56.014 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 11:47:21.331 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 11:47:21.340 +0300	USR - Verify Data	0	script steps imported : 1
+2025-08-22 11:47:21.340 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 11:47:26.682 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 11:47:26.683 +0300	USR - Verify Data	0	script steps imported : 1
+2025-08-22 11:47:26.684 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 11:47:29.459 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 11:47:29.469 +0300	USR - Verify Data	0	script steps imported : 1
+2025-08-22 11:47:29.469 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 11:50:03.376 +0300	TemporaApp.fmp12	0	Import operations started
+2025-08-22 11:50:03.423 +0300	TemporaApp.fmp12	0	Import of fields from clipboard started
+2025-08-22 11:50:03.426 +0300	UTL	0	fields imported : 1
+2025-08-22 11:50:03.427 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 11:50:32.033 +0300	TemporaApp.fmp12	0	Import operations committed
+2025-08-22 11:50:32.041 +0300	TemporaApp.fmp12	0	==================================================================
+2025-08-22 11:53:41.767 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 11:53:41.776 +0300	USR - Verify Data	0	script steps imported : 6
+2025-08-22 11:53:41.778 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 11:57:27.907 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 11:57:27.917 +0300	USR - Verify Data	0	script steps imported : 5
+2025-08-22 11:57:27.918 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 12:01:39.430 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 12:01:39.439 +0300	USR - Verify Data	0	script steps imported : 2
+2025-08-22 12:01:39.440 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 12:01:43.657 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 12:01:43.666 +0300	USR - Verify Data	0	script steps imported : 10
+2025-08-22 12:01:43.667 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 12:02:36.144 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 12:02:36.152 +0300	USR - Verify Data	0	script steps imported : 1
+2025-08-22 12:02:36.152 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 12:50:26.037 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 12:50:26.039 +0300	New Script	0	script steps imported : 6
+2025-08-22 12:50:26.041 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 12:51:21.588 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 12:51:21.598 +0300	USR - Create/Edit User Button	0	script steps imported : 1
+2025-08-22 12:51:21.598 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 12:51:30.808 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 12:51:30.811 +0300	USR - Verify Data	0	script steps imported : 1
+2025-08-22 12:51:30.812 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 12:52:47.426 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 12:52:47.436 +0300	NAV - Go to first Page	0	script steps imported : 1
+2025-08-22 12:52:47.437 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 12:52:58.454 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 12:52:58.462 +0300	NAV - Close window	0	script steps imported : 1
+2025-08-22 12:52:58.463 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 12:53:02.608 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 12:53:02.617 +0300	NAV - Modular go to	0	script steps imported : 1
+2025-08-22 12:53:02.618 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 12:54:23.570 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 12:54:23.581 +0300	USR - Create/Edit User Button	0	script steps imported : 14
+2025-08-22 12:54:23.582 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 12:56:34.806 +0300	TemporaApp.fmp12	0	Import operations started
+2025-08-22 12:56:34.840 +0300	TemporaApp.fmp12	0	Import of custom functions from clipboard started
+2025-08-22 12:56:35.012 +0300	TemporaApp.fmp12	0	custom functions imported : 94
+2025-08-22 12:56:35.014 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 20:54:50.655 +0300	TemporaApp.fmp12	0	Import operations started
+2025-08-22 20:54:50.670 +0300	TemporaApp.fmp12	0	Import of fields from clipboard started
+2025-08-22 20:54:50.670 +0300	Project	0	fields imported : 1
+2025-08-22 20:54:50.670 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 20:56:24.722 +0300	TemporaApp.fmp12	0	Import operations committed
+2025-08-22 20:56:24.722 +0300	TemporaApp.fmp12	0	==================================================================
+2025-08-22 21:17:16.457 +0300	TemporaApp.fmp12	0	Import operations started
+2025-08-22 21:17:16.488 +0300	TemporaApp.fmp12	0	Import of fields from clipboard started
+2025-08-22 21:17:16.488 +0300	Task	0	fields imported : 1
+2025-08-22 21:17:16.488 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 21:17:48.459 +0300	TemporaApp.fmp12	0	Import of fields from clipboard started
+2025-08-22 21:17:48.483 +0300	Task	0	fields imported : 2
+2025-08-22 21:17:48.483 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 21:20:33.498 +0300	TemporaApp.fmp12	0	Import operations committed
+2025-08-22 21:20:33.498 +0300	TemporaApp.fmp12	0	==================================================================
+2025-08-22 22:57:50.501 +0300	TemporaApp.fmp12	0	Import operations started
+2025-08-22 22:57:50.524 +0300	TemporaApp.fmp12	0	Import of fields from clipboard started
+2025-08-22 22:57:50.524 +0300	Documents	0	Field “ZK_IDUser_F” imported as “ZK_IDUser_F 2” since a field named “ZK_IDUser_F” already exists.
+2025-08-22 22:57:50.524 +0300	Documents	0	fields imported : 1
+2025-08-22 22:57:50.524 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 22:59:14.956 +0300	TemporaApp.fmp12	0	Import operations committed
+2025-08-22 22:59:14.976 +0300	TemporaApp.fmp12	0	==================================================================
+2025-08-22 23:05:33.009 +0300	TemporaApp.fmp12	0	Import operations started
+2025-08-22 23:05:33.038 +0300	TemporaApp.fmp12	0	Import of fields from clipboard started
+2025-08-22 23:05:33.043 +0300	UTL	0	fields imported : 7
+2025-08-22 23:05:33.043 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-22 23:07:42.460 +0300	TemporaApp.fmp12	0	Import operations committed
+2025-08-22 23:07:42.481 +0300	TemporaApp.fmp12	0	==================================================================
+2025-08-22 23:16:23.673 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-22 23:16:23.688 +0300	NAV - Modular go to	0	script steps imported : 1
+2025-08-22 23:16:23.688 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-25 11:21:09.938 +0300	TemporaApp.fmp12	0	Import operations started
+2025-08-25 11:21:09.954 +0300	TemporaApp.fmp12	0	Import of fields from clipboard started
+2025-08-25 11:21:09.954 +0300	WorkTime	0	fields imported : 3
+2025-08-25 11:21:09.954 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-25 11:21:49.270 +0300	TemporaApp.fmp12	0	Import operations committed
+2025-08-25 11:21:49.270 +0300	TemporaApp.fmp12	0	==================================================================
+2025-08-25 11:27:51.797 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-25 11:27:51.797 +0300	NAV - Modular go to	0	script steps imported : 1
+2025-08-25 11:27:51.797 +0300	TemporaApp.fmp12	0	Import completed
+2025-08-25 14:48:13.868 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-08-25 14:48:13.868 +0300	WRK - Change Timer Status	0	script steps imported : 3
+2025-08-25 14:48:13.868 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 16:45:09.377 +0300	TemporaApp.fmp12	0	Import operations started
+2025-09-01 16:45:09.388 +0300	TemporaApp.fmp12	0	Import of fields from clipboard started
+2025-09-01 16:45:09.403 +0300	TimerSession	0	fields imported : 6
+2025-09-01 16:45:09.408 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 16:47:45.485 +0300	TemporaApp.fmp12	0	Import operations committed
+2025-09-01 16:47:45.486 +0300	TemporaApp.fmp12	0	==================================================================
+2025-09-01 17:02:48.739 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 17:02:48.747 +0300	WRK - Create Working Day	0	script steps imported : 1
+2025-09-01 17:02:48.755 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 17:09:57.051 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 17:09:57.068 +0300	WRK - Change Timer Status	0	script steps imported : 1
+2025-09-01 17:09:57.071 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 17:14:26.212 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 17:14:26.215 +0300	WRK - Create Working Day	0	script steps imported : 1
+2025-09-01 17:14:26.215 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 17:15:19.487 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 17:15:19.487 +0300	WRK - Create Working Day	0	script steps imported : 1
+2025-09-01 17:15:19.487 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 17:16:08.749 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 17:16:08.756 +0300	WRK - Create Working Day	0	script steps imported : 1
+2025-09-01 17:16:08.756 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 17:19:33.272 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 17:19:33.279 +0300	WRK - Change Timer Status	0	script steps imported : 1
+2025-09-01 17:19:33.279 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 17:20:23.266 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 17:20:23.277 +0300	WRK - Create Working Day	3702	Unknown Error: <unknown>.
+2025-09-01 17:20:23.277 +0300	WRK - Create Working Day	0	script steps imported : 22
+2025-09-01 17:20:23.277 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 17:21:03.213 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 17:21:03.226 +0300	WRK - Create Working Day	0	script steps imported : 10
+2025-09-01 17:21:03.226 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 17:22:38.846 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 17:22:38.846 +0300	WRK - Create Working Day	0	script steps imported : 1
+2025-09-01 17:22:38.854 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 22:43:58.372 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 22:43:58.372 +0300	WRK - Change Timer Status	0	script steps imported : 1
+2025-09-01 22:43:58.388 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 22:44:10.269 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 22:44:10.269 +0300	WRK - Change Timer Status	0	script steps imported : 1
+2025-09-01 22:44:10.269 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 22:52:08.827 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 22:52:08.844 +0300	NAV - Modular Go to Object	0	script steps imported : 1
+2025-09-01 22:52:08.844 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 22:55:27.891 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 22:55:27.901 +0300	WRK - Select Project	0	script steps imported : 2
+2025-09-01 22:55:27.901 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 23:06:08.408 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 23:06:08.425 +0300	NAV - Clear Global By Name	0	script steps imported : 1
+2025-09-01 23:06:08.425 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 23:48:18.017 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 23:48:18.017 +0300	WRK - Create Working Day	0	script steps imported : 1
+2025-09-01 23:48:18.017 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 23:55:16.123 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 23:55:16.139 +0300	WRK - Change Timer Status	0	script steps imported : 1
+2025-09-01 23:55:16.139 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 23:55:37.828 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 23:55:37.843 +0300	WRK - Change Timer Status	0	script steps imported : 1
+2025-09-01 23:55:37.843 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 23:56:01.290 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 23:56:01.300 +0300	WRK - Change Timer Status	0	script steps imported : 1
+2025-09-01 23:56:01.300 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-01 23:57:15.578 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-01 23:57:15.578 +0300	WRK - Change Timer Status	0	script steps imported : 1
+2025-09-01 23:57:15.578 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-10 11:05:52.189 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-10 11:05:52.189 +0300	WRK - Change Timer Status	0	script steps imported : 1
+2025-09-10 11:05:52.189 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-10 14:07:29.704 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-10 14:07:29.706 +0300	WRK - Working Time By User	0	script steps imported : 1
+2025-09-10 14:07:29.708 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-10 14:31:57.667 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-10 14:31:57.667 +0300	WRK - Working Time By User	0	script steps imported : 1
+2025-09-10 14:31:57.667 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-10 14:43:40.695 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-10 14:43:40.695 +0300	WRK - Working Time By User	0	script steps imported : 1
+2025-09-10 14:43:40.695 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-10 15:11:02.117 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-10 15:11:02.122 +0300	NAV - Modular go to	0	script steps imported : 1
+2025-09-10 15:11:02.123 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-10 23:57:37.893 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-10 23:57:37.893 +0300	New Script	0	script steps imported : 2
+2025-09-10 23:57:37.893 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-10 23:59:37.035 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-10 23:59:37.044 +0300	WRK - Is Creating Working Time	0	script steps imported : 1
+2025-09-10 23:59:37.044 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-11 00:09:49.784 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-11 00:09:49.803 +0300	WRK - Create Working Time from Butons Copy	0	script steps imported : 2
+2025-09-11 00:09:49.804 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-11 00:21:31.204 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-11 00:21:31.225 +0300	WRK - Verify Fields	0	script steps imported : 2
+2025-09-11 00:21:31.225 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-11 00:33:21.199 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-11 00:33:21.199 +0300	WRK - Verify Fields	0	script steps imported : 1
+2025-09-11 00:33:21.199 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-11 00:38:08.181 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-11 00:38:08.181 +0300	WRK - Create Working Time from Butons Copy	0	script steps imported : 1
+2025-09-11 00:38:08.197 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-11 00:41:07.841 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-11 00:41:07.849 +0300	WRK - Is Creating Working Time	0	script steps imported : 5
+2025-09-11 00:41:07.849 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-14 00:01:12.627 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-14 00:01:12.629 +0300	USR - Add Default Profile Picture	0	script steps imported : 1
+2025-09-14 00:01:12.629 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-14 00:04:40.530 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-14 00:04:40.555 +0300	New Script	0	script steps imported : 18
+2025-09-14 00:04:40.555 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-19 00:02:50.854 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-19 00:02:50.854 +0300	New Script	0	script steps imported : 1
+2025-09-19 00:02:50.854 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-19 13:37:24.400 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-19 13:37:24.406 +0300	USR - Create/Edit User Button	0	script steps imported : 16
+2025-09-19 13:37:24.407 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-19 13:37:36.145 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-19 13:37:36.155 +0300	USR - Create/Edit User Button	0	script steps imported : 1
+2025-09-19 13:37:36.156 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-19 13:41:05.601 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-19 13:41:05.611 +0300	USR - Create User Record	0	script steps imported : 1
+2025-09-19 13:41:05.612 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-19 13:41:36.536 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-19 13:41:36.546 +0300	USR - Create User Record	0	script steps imported : 1
+2025-09-19 13:41:36.547 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-19 13:55:43.610 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-19 13:55:43.613 +0300	USR - Create/Edit User Button	0	script steps imported : 12
+2025-09-19 13:55:43.614 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-19 14:44:37.098 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-19 14:44:37.100 +0300	USR - Create/Edit User Button	0	script steps imported : 1
+2025-09-19 14:44:37.101 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-19 15:14:43.617 +0300	TemporaApp.fmp12	0	Import of scripts from clipboard started
+2025-09-19 15:14:43.620 +0300	TemporaApp.fmp12	0	Script “USR - Add Default Profile Picture” imported as “USR - Add Default Profile Picture 2” since a script named “USR - Add Default Profile Picture” already exists.
+2025-09-19 15:14:43.627 +0300	USR - Add Default Profile Picture 2	0	script steps imported : 18
+2025-09-19 15:14:43.628 +0300	TemporaApp.fmp12	0	scripts imported : 1
+2025-09-19 15:14:43.629 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-19 15:28:47.379 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-19 15:28:47.387 +0300	MOD - Add Default Picture	0	script steps imported : 1
+2025-09-19 15:28:47.388 +0300	TemporaApp.fmp12	0	Import completed
+2025-09-19 15:31:09.738 +0300	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-09-19 15:31:09.746 +0300	MOD - Add Default Picture	0	script steps imported : 1
+2025-09-19 15:31:09.747 +0300	TemporaApp.fmp12	0	Import completed
+2025-11-12 14:02:42.670 +0200	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-11-12 14:02:42.678 +0200	LOG - TRG - Create Log from JSON	0	script steps imported : 1
+2025-11-12 14:02:42.681 +0200	TemporaApp.fmp12	0	Import completed
+2025-11-12 14:03:13.853 +0200	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-11-12 14:03:13.857 +0200	LOG - TRG - Create Log from JSON	0	script steps imported : 1
+2025-11-12 14:03:13.859 +0200	TemporaApp.fmp12	0	Import completed
+2025-11-12 14:18:58.148 +0200	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-11-12 14:18:58.159 +0200	WRK - Create Working Time from Butons	0	script steps imported : 1
+2025-11-12 14:18:58.159 +0200	TemporaApp.fmp12	0	Import completed
+2025-11-12 14:21:54.273 +0200	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-11-12 14:21:54.276 +0200	WRK - Create Working Time from Butons	0	script steps imported : 1
+2025-11-12 14:21:54.277 +0200	TemporaApp.fmp12	0	Import completed
+2025-11-12 14:24:07.181 +0200	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-11-12 14:24:07.185 +0200	WRK - Create Working Time from Butons	0	script steps imported : 1
+2025-11-12 14:24:07.186 +0200	TemporaApp.fmp12	0	Import completed
+2025-11-12 14:25:20.893 +0200	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-11-12 14:25:20.893 +0200	WRK - Create Working Time from Butons	0	script steps imported : 1
+2025-11-12 14:25:20.893 +0200	TemporaApp.fmp12	0	Import completed
+2025-11-12 14:56:07.949 +0200	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-11-12 14:56:07.957 +0200	WRK - Create Working Time history	0	script steps imported : 1
+2025-11-12 14:56:07.959 +0200	TemporaApp.fmp12	0	Import completed
+2025-11-12 15:20:46.833 +0200	TemporaApp.fmp12	0	Import of scripts from clipboard started
+2025-11-12 15:20:46.836 +0200	TemporaApp.fmp12	0	Script “USR - TRG - Find Filter” imported as “USR - TRG - Find Filter 2” since a script named “USR - TRG - Find Filter” already exists.
+2025-11-12 15:20:46.838 +0200	USR - TRG - Find Filter 2	0	script steps imported : 16
+2025-11-12 15:20:46.841 +0200	TemporaApp.fmp12	0	scripts imported : 1
+2025-11-12 15:20:46.843 +0200	TemporaApp.fmp12	0	Import completed
+2025-11-12 15:23:33.726 +0200	TemporaApp.fmp12	0	Import of script steps from clipboard started
+2025-11-12 15:23:33.729 +0200	MOD - TRG - Find Filter	0	script steps imported : 9
+2025-11-12 15:23:33.731 +0200	TemporaApp.fmp12	0	Import completed

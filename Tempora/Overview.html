@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang='en'>
+    <head>
+        <meta charset='utf-8'/>
+        <meta name='viewport' content='width=device-width,initial-scale=1'/>
+        <title>Mini Overview – Work vs Break</title>
+        <link href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap' rel='stylesheet'/>
+        <style>
+            :root {
+                --bg: #ffffff;
+                --text: #1f2937;
+                --muted: #6b7280;
+                --border: #e5e7eb;
+                --track: #f3f4f6;
+                --accent: #ff6a63;
+                --breakTone: #fca5a5;
+                --shadow: 0 6px 22px rgba(0, 0, 0, 0.06);
+            }
+
+            html {
+                overflow: hidden
+            }
+
+            * {
+                box-sizing: border-box;
+            }
+
+            body {
+                margin: 0;
+                background: var(--bg);
+                color: var(--text);
+                font: 14px/1.5 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial;
+            }
+
+            .wrap {
+                max-width: 760px;
+            }
+
+            .card {
+                background: #fff;
+                border-radius: 16px;
+            }
+
+            .controls {
+                display: flex;
+                align-items: center;
+                flex-wrap: wrap;
+                margin-bottom: 6px;
+            }
+
+            select, input[type='date'] {
+                border: 1px solid var(--border);
+                border-radius: 10px;
+                background: #fff;
+                padding: 6px 10px;
+                font: inherit;
+                color: inherit;
+            }
+
+            .date {
+                display: none;
+            }
+
+            .date.show {
+                display: inline-block;
+            }
+
+            #rangeLabel {
+                color: var(--muted);
+                margin-left: auto;
+            }
+
+            .bar {
+                margin: 14px 0;
+            }
+
+            .bar .header {
+                display: flex;
+                justify-content: space-between;
+                align-items: baseline;
+                margin-bottom: 6px;
+            }
+
+            .bar .label {
+                font-weight: 600;
+            }
+
+            .bar .val {
+                color: var(--muted);
+                font-size: 12px;
+            }
+
+            .track {
+                width: 100%;
+                height: 14px;
+                background: var(--track);
+                border-radius: 999px;
+                overflow: hidden;
+            }
+
+            .fill {
+                height: 100%;
+                border-radius: 999px;
+                transition: width 0.25s ease;
+            }
+
+            .fill.work {
+                background: var(--accent);
+            }
+
+            .fill.break {
+                background: var(--breakTone);
+            }
+        </style>
+    </head>
+    <body>
+        <div class='wrap'>
+            <div class='card'>
+                <div class='controls'>
+                    <select id='period'>
+                        <option value='week'>Week (current)</option>
+                        <option value='month'>Month (current)</option>
+                        <option value='custom'>Custom</option>
+                    </select>
+                    <input id='from' type='date' class='date'/>
+                    <input id='to' type='date' class='date'/>
+                    <span id='rangeLabel'></span>
+                </div>
+                <div class='bar'>
+                    <div class='header'>
+                        <div class='label'>Working time</div>
+                        <div class='val' id='workedText'>0h 00m</div>
+                    </div>
+                    <div class='track'>
+                        <div id='workedFill' class='fill work' style='width: 0%'></div>
+                    </div>
+                </div>
+                <div class='bar'>
+                    <div class='header'>
+                        <div class='label'>Breaks</div>
+                        <div class='val' id='breakText'>0h 00m</div>
+                    </div>
+                    <div class='track'>
+                        <div id='breakFill' class='fill break' style='width: 0%'></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script>
+            ( () => {
+                const fmtHM = (mins) => {
+                    const m = Math.round(Math.max(0, mins || 0));
+                    const h = Math.floor(m / 60);
+                    const mm = m % 60;
+                    return `${h}h ${String(mm).padStart(2, '0')}m`;
+                }
+                ;
+                const isoDay = (d) => new Date(d.getFullYear(),d.getMonth(),d.getDate()).toISOString().slice(0, 10);
+                const parseISO = (s) => new Date(s + (s.length === 10 ? 'T00:00:00' : ''));
+                const parseToMinutes = (v) => {
+                    if (!v)
+                        return 0;
+                    const s = String(v).trim().toLowerCase();
+                    const h = s.match(/(\d+)\s*h/);
+                    const m = s.match(/(\d+)\s*m/);
+                    if (h || m)
+                        return ((h ? parseInt(h[1], 10) * 60 : 0) + (m ? parseInt(m[1], 10) : 0));
+                    if (/^\d+$/.test(s))
+                        return parseInt(s, 10);
+                    return 0;
+                }
+                ;
+                function currentWeek() {
+                    const now = new Date();
+                    const monday = (now.getDay() + 6) % 7;
+                    const start = new Date(now);
+                    start.setDate(now.getDate() - monday);
+                    const end = new Date(start);
+                    end.setDate(start.getDate() + 6);
+                    return {
+                        start,
+                        end
+                    };
+                }
+                function currentMonth() {
+                    const now = new Date();
+                    const start = new Date(now.getFullYear(),now.getMonth(),1);
+                    const end = new Date(now.getFullYear(),now.getMonth() + 1,0);
+                    return {
+                        start,
+                        end
+                    };
+                }
+                let DAYS = [{
+                    date: "9/2/2025",
+                    time: "1m",
+                    break: 0
+                }, {
+                    date: "9/2/2025",
+                    time: "",
+                    break: 0
+                }, {
+                    date: "9/10/2025",
+                    time: "2m",
+                    break: 0
+                }, {
+                    date: "9/10/2025",
+                    time: "",
+                    break: 0
+                }, {
+                    date: "9/10/2025",
+                    time: "",
+                    break: 0
+                }, {
+                    date: "9/10/2025",
+                    time: "5m",
+                    break: 0
+                }, {
+                    date: "9/10/2025",
+                    time: "2m",
+                    break: 0
+                }];
+                const periodSel = document.getElementById('period');
+                const fromInp = document.getElementById('from');
+                const toInp = document.getElementById('to');
+                const rangeLab = document.getElementById('rangeLabel');
+                const workedText = document.getElementById('workedText');
+                const breakText = document.getElementById('breakText');
+                const workedFill = document.getElementById('workedFill');
+                const breakFill = document.getElementById('breakFill');
+                function toIsoKey(input) {
+                    if (!input)
+                        return '';
+                    const s = String(input).trim();
+                    if (/^\d{4}-\d{2}-\d{2}$/.test(s))
+                        return s;
+                    const mdy = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+                    if (mdy) {
+                        const mm = parseInt(mdy[1], 10);
+                        const dd = parseInt(mdy[2], 10);
+                        const yy = parseInt(mdy[3], 10);
+                        return new Date(yy,mm - 1,dd).toISOString().slice(0, 10);
+                    }
+                    const d = new Date(s);
+                    if (!isNaN(d))
+                        return d.toISOString().slice(0, 10);
+                    return '';
+                }
+                function normalizeDays(arr) {
+                    return (arr || []).map(d => {
+                        const mins = parseToMinutes(d.time);
+                        return d.break == 1 ? {
+                            date: toIsoKey(d.date),
+                            work: 0,
+                            break: mins
+                        } : {
+                            date: toIsoKey(d.date),
+                            work: mins,
+                            break: 0
+                        };
+                    }
+                    );
+                }
+                function totalsBetween(start, end) {
+                    const list = normalizeDays(DAYS);
+                    let work = 0
+                      , brk = 0;
+                    for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) {
+                        const k = isoDay(d);
+                        list.filter( (x) => x.date === k).forEach( (v) => {
+                            work += v.work;
+                            brk += v.break;
+                        }
+                        );
+                    }
+                    return {
+                        work,
+                        brk
+                    };
+                }
+                function renderRange(start, end) {
+                    const {work, brk} = totalsBetween(start, end);
+                    workedText.textContent = fmtHM(work);
+                    breakText.textContent = fmtHM(brk);
+                    rangeLab.textContent = `${isoDay(start)} → ${isoDay(end)}`;
+                    const maxVal = Math.max(work, brk, 1);
+                    workedFill.style.width = `${(work / maxVal) * 100}%`;
+                    breakFill.style.width = `${(brk / maxVal) * 100}%`;
+                }
+                function updateFromSelector() {
+                    const v = periodSel.value;
+                    if (v === 'custom') {
+                        fromInp.classList.add('show');
+                        toInp.classList.add('show');
+                        if (!fromInp.value || !toInp.value) {
+                            const {start, end} = currentWeek();
+                            fromInp.value = isoDay(start);
+                            toInp.value = isoDay(end);
+                        }
+                        renderRange(parseISO(fromInp.value), parseISO(toInp.value));
+                    } else {
+                        fromInp.classList.remove('show');
+                        toInp.classList.remove('show');
+                        const rng = v === 'week' ? currentWeek() : currentMonth();
+                        renderRange(rng.start, rng.end);
+                    }
+                }
+                periodSel.addEventListener('change', updateFromSelector);
+                fromInp.addEventListener('input', () => {
+                    if (periodSel.value === 'custom' && fromInp.value && toInp.value)
+                        renderRange(parseISO(fromInp.value), parseISO(toInp.value));
+                }
+                );
+                toInp.addEventListener('input', () => {
+                    if (periodSel.value === 'custom' && fromInp.value && toInp.value)
+                        renderRange(parseISO(fromInp.value), parseISO(toInp.value));
+                }
+                );
+                window.setOverviewData = function(daysArray) {
+                    DAYS = daysArray;
+                    updateFromSelector();
+                }
+                ;
+                window.setPeriod = function(key) {
+                    periodSel.value = key;
+                    updateFromSelector();
+                }
+                ;
+                window.setCustomDates = function(fromISO, toISO) {
+                    periodSel.value = 'custom';
+                    fromInp.value = fromISO;
+                    toInp.value = toISO;
+                    updateFromSelector();
+                }
+                ;
+                updateFromSelector();
+            }
+            )();
+        </script>
+    </body>
+</html>
