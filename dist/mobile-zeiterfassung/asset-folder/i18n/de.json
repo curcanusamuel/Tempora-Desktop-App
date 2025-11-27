@@ -1,0 +1,182 @@
+{
+    "ALERT": {
+        "HOUR": {
+            "DELETE": "Folgenden Stundeneintrag löschen?",
+            "FEE_RECORD_EXISTS": "Dieser Zeiteintrag kann nicht bearbeitet werden, da er bereits als Zeithonorar in dem entsprechenden Auftrag angelegt wurde.",
+            "NEW_GROUP": "Name für neue Gruppe?"
+        },
+        "LOGIN": {
+            "INCOMPATIBLE": "Diese Version der mobilen Zeiterfassung ist nicht mit Ihrer PROJEKT PRO Version kompatibel. \rGehen Sie über 'Hilfe' auf 'Nach Update suchen' um die erforderliche Version der mobilen Zeiterfassung zu installieren.\rSollte das nicht zum Erfolg führen kontaktieren sie den PROJEKT PRO Support um das Problem zu analysieren.",
+            "INVALID_CREDENTIALS": "Username und Passwort stimmen nicht. Bitte prüfen und korrigieren Sie die Eingaben.",
+            "LOGIN_NOT_ACTIVATED": "Der Login des Benutzers ist in PROJEKT PRO nicht aktiviert.",
+            "MISSING_LICENSE": "Sie haben nicht die erforderliche PRO controlling Lizenz in PROJEKT PRO.",
+            "NETWORK_ERROR": "Es ist ein Netzwerk Fehler aufgetreten.",
+            "NO_STAFF_RECORD": "Der Benutzer ist nicht als Mitarbeiter im PRO controlling angelegt.",
+            "UNKNOWN_ERROR": "Beim Login ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut."
+        },
+        "SHARED": {
+            "CANCEL_BUTTON": "Abbrechen",
+            "ERROR": {
+                "LOADING": "Beim Laden von Daten ist ein Fehler aufgetreten. Wiederholen Sie den Vorgang. Sollte das Verhalten weiterhin auftreten prüfen Sie Ihre Internet- und Netzwerkverbindungen. Bei anhaltenden Problemen kontaktieren Sie den PROJEKT PRO Support.",
+                "LOCKED": "Dieser Datensatz wird gerade durch einen anderen Benutzer bearbeitet.",
+                "NETWORK": "Es ist ein Fehler aufgetreten. Bitte prüfen Sie Ihre Internet- und Netzwerkverbindungen.",
+                "UNKNOWN": "Es ist ein Fehler aufgetreten"
+            },
+            "OK_BUTTON": "OK"
+        },
+        "SHORTFALL": {
+            "ADD_FORBIDDEN": "Sie haben nicht die erforderlichen Berechtigungen um Urlaubs- oder Krankheitseinträge zu erfassen. Prüfen Sie die Einstellungen im PRO controlling oder sprechen Sie mit Ihrem PROJEKT PRO Systemadministrator.",
+            "DELETE_CONFIRM": "Löschen?",
+            "DELETE_FORBIDDEN": "Sie haben nicht die erforderlichen Berechtigungen um Urlaubs- oder Krankheitseinträge zu löschen. Prüfen Sie die Einstellungen im PRO controlling oder sprechen Sie mit dem Büroinhaber."
+        },
+        "TIMECLOCK": {
+            "DELETE": "Eintrag löschen?"
+        }
+    },
+    "ANALYTIC": {
+        "DAILY": {
+            "DAILY_TARGET": "Tagessoll",
+            "DIFFERENCE": "Differenz",
+            "ERROR_DIFFERENCE": "Projektzeit weicht von Arbeitszeit ab",
+            "HEADER": "Tagesauswertung",
+            "HOURS": "Stunden",
+            "OVERTIME": "Überstunden",
+            "PROJECT_HOURS": "Projektzeit",
+            "WORK_HOURS": "Arbeitszeit"
+        },
+        "MEMBER": {
+            "HEADER": "Mitarbeiterauswertung",
+            "OVERTIME_DAY": "Überstunden Tag",
+            "OVERTIME_MONTH": "Überstunden Monat",
+            "OVERTIME_WITHOUT_TOLERANCE": "ohne Abzug der Überstundentoleranz",
+            "OVERTIME_WITH_TOLERANCE": "mit Abzug der Überstundentoleranz",
+            "OVERTIME_YEAR": "Überstunden Jahr",
+            "VACATION_REMAINING": "Resturlaub zum heutigen Tag"
+        }
+    },
+    "HOME": {
+        "ANALYTIC": "Überblick",
+        "CHANGELOG": "Versionshinweise",
+        "FOOTER": "PROJEKT PRO mobile Zeiterfassung - Version {{version}} | Angemeldet: {{username}}",
+        "HELP": "Hilfe",
+        "HOUR": "Projektzeit",
+        "LICENSES": "Open Source Lizenzen",
+        "LOGOUT": "Abmelden",
+        "NAV_SHORTFALL": "Urlaub",
+        "NAV_TIME": "Zeiterfassung",
+        "SUPPORT": "Support",
+        "TIMECLOCK": "Arbeitszeit",
+        "TIMECLOCK_CALENDAR": "Kalender",
+        "VERSION": "Version"
+    },
+    "HOUR": {
+        "ADD_AND_NEXT": "Hinzufügen und Nächster",
+        "CONTINUE": "Fortsetzen",
+        "CUSTOMER": "Auftraggeber",
+        "FACTOR": "Faktor",
+        "FEE": "Zeithonorar",
+        "FEE_SHORT": "ZH",
+        "GROUP": "Gruppe",
+        "GROUP_NEW": "Neu...",
+        "HISTORY": "Letzte Einträge",
+        "HOMEOFFICE": "Homeoffice",
+        "HOMEOFFICE_DAY": "Homeofficetag",
+        "HOMEOFFICE_DISABLE": "Homeoffice deaktivieren",
+        "HOMEOFFICE_ENABLE": "Homeoffice aktivieren",
+        "HOMEOFFICE_SHORT": "HO",
+        "ORDER": "Auftrag",
+        "PERCENT": "Anteil",
+        "POSITION": "LPhase",
+        "PROJECT": "Projekt",
+        "SAVE_AND_NEXT": "Speichern und Nächster",
+        "TRAVEL": "Reise"
+    },
+    "LOGIN": {
+        "HELP": "Probleme bei der Anmeldung?",
+        "LOGIN_BTN": "Login",
+        "PASSWORD": "Passwort",
+        "USERNAME": "Username"
+    },
+    "PWA": {
+        "INSTALL_BUTTON": "mobile Zeiterfassung installieren",
+        "IOS_TEXT_1": "Für die Installation klicken Sie auf das Icon",
+        "IOS_TEXT_2": "Im Anschluss wählen sie 'Zum Home-Bildschirm' um den Vorgang abzuschließen.",
+        "UPDATE_MESSAGE": "Neue Version am Server. Jetzt aktualisieren?"
+    },
+    "SHARED": {
+        "ADD": "Hinzufügen",
+        "CANCEL": "Abbrechen",
+        "DATE": "Datum",
+        "DELETE": "Löschen",
+        "DESCRIPTION": "Beschreibung",
+        "DUPLICATE": "Duplizieren",
+        "DURATION": "Dauer",
+        "DURATION_HOUR": "Dauer (h)",
+        "EDIT": "Bearbeiten",
+        "END": "Ende",
+        "LOADING": "Laden...",
+        "MEMBER": "Mitarbeiter",
+        "NO_RECORDS": "Keine Datensätze gefunden",
+        "SAVE": "Speichern",
+        "SEARCH": "Suche",
+        "SEARCH_NO_RESULTS": "Keine Optionen gefunden",
+        "START": "Beginn",
+        "TIMEPICKER": {
+            "CANCEL": "Abbrechen",
+            "SET": "Setzen"
+        }
+    },
+    "SHORTFALL": {
+        "ACCEPTED": "Genehmigt",
+        "ACCEPTED_SHORT": "Gen.",
+        "ANALYTIC": {
+            "DAYS": "Tage",
+            "HEADER": "Urlaubsauswertung",
+            "HEADER_SICK": "Krankheit",
+            "HEADER_VACATION": "Urlaub",
+            "SICK_DAYS": "Krankheitstage",
+            "SICK_DAYS_PLANNED": "Geplante Krankheitstage",
+            "VACATION_PLANNED": "Geplanter Urlaub",
+            "VACATION_PLANNED_REMAINING": "Resturlaub",
+            "VACATION_REMAINING_PREV_YEAR": "Resturlaub Vorjahr",
+            "VACATION_SPECIAL_PLANNED": "Geplanter Sonderurlaub",
+            "VACATION_SPECIAL_TAKEN": "Genommener Sonderurlaub",
+            "VACATION_TAKEN": "Genommener Urlaub",
+            "VACATION_TOTAL": "Urlaubsanspruch Jahr",
+            "VACATION_TOTAL_PLUS_PREV": "Urlaubsanspruch"
+        },
+        "CARD_ANALYTIC": "Überblick",
+        "CARD_CALENDAR": "Kalender",
+        "CARD_VACATION": "Urlaub  Krankheit  Feiertag",
+        "DURATION": "Dauer (d)",
+        "HEADER": "Urlaub / Krankheit",
+        "TYPE": "Typ",
+        "TYPE_HOLIDAY": "Feiertag",
+        "TYPE_HOLIDAY_SHORT": "F",
+        "TYPE_SICK": "Krankheit",
+        "TYPE_SICK_SHORT": "K",
+        "TYPE_SPECIAL_VACATION": "Sonderurlaub",
+        "TYPE_SPECIAL_VACATION_SHORT": "S",
+        "TYPE_VACATION": "Urlaub",
+        "TYPE_VACATION_SHORT": "U",
+        "YEAR": "Jahr"
+    },
+    "TIMECLOCK": {
+        "INCOMPLETE_HIDE": "Offene Einträge verstecken",
+        "INCOMPLETE_SHOW": "Offene Einträge anzeigen",
+        "INCOMPLETE_WARNING": "Es liegen offene Einträge in der Vergangenheit vor. Prüfen und ergänzen Sie diese Einträge.",
+        "NOTE": "Notiz",
+        "OFFSITE_START": "Dienstgang Anfang",
+        "OFFSITE_STOP": "Dienstgang Ende",
+        "PAUSE_START": "Pause Anfang",
+        "PAUSE_STOP": "Pause Ende",
+        "TYPE": "Typ",
+        "TYPE_OFFSITE": "Dienstgang",
+        "TYPE_PAUSE": "Pause",
+        "TYPE_WORK": "Arbeitszeit",
+        "WORK_HOURS": "Arbeitszeit",
+        "WORK_HOURS_TIME": "Arbeitszeit bis",
+        "WORK_START": "Kommen",
+        "WORK_STOP": "Gehen"
+    }
+}

@@ -1,0 +1,12 @@
+<svg id="Ebene_1" data-name="Ebene 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28.01 25.83">
+  <g>
+    <g>
+      <path d="M23.29,21.69a6.31,6.31,0,1,1,6.3-6.31h0A6.32,6.32,0,0,1,23.29,21.69Zm0-11.34a5,5,0,1,0,5,5A5,5,0,0,0,23.29,10.35Z" transform="translate(-6.62 -9.08)"/>
+      <path d="M34.62,34.92H12v-.63a11.34,11.34,0,1,1,22.67,0ZM13.23,33.66H33.35a10.08,10.08,0,0,0-20.12,0Z" transform="translate(-6.62 -9.08)"/>
+    </g>
+    <g>
+      <rect x="2.15" y="13.81" width="1.03" height="5.33"/>
+      <rect x="8.77" y="22.89" width="1.03" height="5.33" transform="translate(-22.89 25.75) rotate(-90)"/>
+    </g>
+  </g>
+</svg>

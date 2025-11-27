@@ -1,0 +1,182 @@
+{
+    "ALERT": {
+        "HOUR": {
+            "DELETE": "Supprimer la saisie d'heure suivante?",
+            "FEE_RECORD_EXISTS": "Ce temps saisi ne peut pas être modifié voyant qu’il est déjà dans un honoraire au temps passé du projet correspondent.",
+            "NEW_GROUP": "Nom du nouveau groupe?"
+        },
+        "LOGIN": {
+            "INCOMPATIBLE": "Cette version de l'enregistrement du temps mobile n'est pas compatible avec votre version PROJEKT PRO.\rAllez dans « Aide » sur « Vérifier la mise à jour » pour installer la version requise de l'enregistrement du temps mobile.\rSi cela n'aboutit pas, contactez l'assistance PROJEKT PRO pour analyser le problème.",
+            "INVALID_CREDENTIALS": "Votre nom d’utilisateur et votre mot de passe sont incorrects! Vérifiez votre saisie.",
+            "LOGIN_NOT_ACTIVATED": "Le login de l’utilisateur n’est pas activé dans PROJEKT PRO.",
+            "MISSING_LICENSE": "Vous ne disposez pas de la licence de PRO controlling requise dans PROJEKT PRO.",
+            "NETWORK_ERROR": "Une erreur réseau s'est produite.",
+            "NO_STAFF_RECORD": "L'utilisateur n'est pas enregistré comme employé dans PRO controlling.",
+            "UNKNOWN_ERROR": "Une erreur s'est produite lors de la connexion. Veuillez réessayer."
+        },
+        "SHARED": {
+            "CANCEL_BUTTON": "Annuler",
+            "ERROR": {
+                "LOADING": "Une erreur s'est produite lors du chargement des données. Répétez le processus. Si le problème persiste, vérifiez vos connexions Internet et réseau. Si les problèmes persistent, contactez l'assistance PROJEKT PRO.",
+                "LOCKED": "Cet ensemble de données est en cours de modification par un autre utilisateur.",
+                "NETWORK": "Une erreur s'est produite. Veuillez vérifier vos connexions Internet et réseau.",
+                "UNKNOWN": "Une erreur s'est produite."
+            },
+            "OK_BUTTON": "OK"
+        },
+        "SHORTFALL": {
+            "ADD_FORBIDDEN": "Vous ne disposez pas des autorisations nécessaires pour saisir les entrées de vacances ou de maladie. Vérifiez les paramètres dans PRO controlling ou parlez à votre administrateur système PROJEKT PRO.",
+            "DELETE_CONFIRM": "Supprimer",
+            "DELETE_FORBIDDEN": "Vous n’êtes pas autorisé à supprimer des enregistrements de congé et / ou de maladie. Veuillez vérifier les paramètres dans PRO controlling ou demandez le propriétaire du bureau."
+        },
+        "TIMECLOCK": {
+            "DELETE": "Supprimer l'entrée ?"
+        }
+    },
+    "ANALYTIC": {
+        "DAILY": {
+            "DAILY_TARGET": "Temps de travail prévu de la journée",
+            "DIFFERENCE": "Différence",
+            "ERROR_DIFFERENCE": "Le temps du projet diffère du temps de travail",
+            "HEADER": "Evaluation jour actuel",
+            "HOURS": "Heures",
+            "OVERTIME": "Heures suppl.",
+            "PROJECT_HOURS": "H. projet",
+            "WORK_HOURS": "Temps de travail"
+        },
+        "MEMBER": {
+            "HEADER": "Evaluation mois/année",
+            "OVERTIME_DAY": "Heures suppl. (jour)",
+            "OVERTIME_MONTH": "Heures suppl. (mois)",
+            "OVERTIME_WITHOUT_TOLERANCE": "avant déduction de la tolérance des heures suppl.",
+            "OVERTIME_WITH_TOLERANCE": "avec déduction de la tolérance des heures suppl.",
+            "OVERTIME_YEAR": "Heures suppl. (année)",
+            "VACATION_REMAINING": "Congé restant à ce jour"
+        }
+    },
+    "HOME": {
+        "ANALYTIC": "aperçu",
+        "CHANGELOG": "Notes de version",
+        "FOOTER": "PROJEKT PRO saisie de temps mobile - Version {{version}} | Compte: {{username}}",
+        "HELP": "Aide",
+        "HOUR": "H. projet",
+        "LICENSES": "Licences open source",
+        "LOGOUT": "Se déconnecter",
+        "NAV_SHORTFALL": "Congé",
+        "NAV_TIME": "Saisie des temps",
+        "SUPPORT": "Support",
+        "TIMECLOCK": "Temps de travail",
+        "TIMECLOCK_CALENDAR": "Calendrier",
+        "VERSION": "Version"
+    },
+    "HOUR": {
+        "ADD_AND_NEXT": "Ajouter et suivant",
+        "CONTINUE": "Continuer",
+        "CUSTOMER": "Maître d'ouvrage",
+        "FACTOR": "Facteur",
+        "FEE": "Hon. au temps passé",
+        "FEE_SHORT": "TP",
+        "GROUP": "Groupe",
+        "GROUP_NEW": "Nouveau…",
+        "HISTORY": "Dernières saisies",
+        "HOMEOFFICE": "Bureau à domicile",
+        "HOMEOFFICE_DAY": "Journée de bureau à domicile",
+        "HOMEOFFICE_DISABLE": "Désactiver bureau à domicile",
+        "HOMEOFFICE_ENABLE": "Activer bureau à domicile",
+        "HOMEOFFICE_SHORT": "B/D",
+        "ORDER": "Contrat",
+        "PERCENT": "Pourcentage",
+        "POSITION": "Phase",
+        "PROJECT": "Projet",
+        "SAVE_AND_NEXT": "Sauvegarder et suivant",
+        "TRAVEL": "Déplacement"
+    },
+    "LOGIN": {
+        "HELP": "Problèmes de connexion?",
+        "LOGIN_BTN": "Connexion",
+        "PASSWORD": "Mot de passe",
+        "USERNAME": "Nom de l'utilisateur"
+    },
+    "PWA": {
+        "INSTALL_BUTTON": "Installer saisie des temps internet",
+        "IOS_TEXT_1": "Cliquez sur l’icône pour démarrer l’installation.",
+        "IOS_TEXT_2": "À la suite cliquez sur „Retourner à la page d’accueil“ pour finaliser.",
+        "UPDATE_MESSAGE": "Nouvelle version sur le serveur. Mise à jour maintenant?"
+    },
+    "SHARED": {
+        "ADD": "Ajouter",
+        "CANCEL": "Annuler",
+        "DATE": "Date",
+        "DELETE": "Supprimer",
+        "DESCRIPTION": "Description",
+        "DUPLICATE": "Dupliquer",
+        "DURATION": "Durée",
+        "DURATION_HOUR": "Durée (h)",
+        "EDIT": "Éditer",
+        "END": "Fin",
+        "LOADING": "Chargement…",
+        "MEMBER": "Collaborateur",
+        "NO_RECORDS": "Aucun set de données trouvé",
+        "SAVE": "Sauvegarder",
+        "SEARCH": "Recherche",
+        "SEARCH_NO_RESULTS": "Aucun options trouvé",
+        "START": "Début",
+        "TIMEPICKER": {
+            "CANCEL": "Annuler",
+            "SET": "Fixer"
+        }
+    },
+    "SHORTFALL": {
+        "ACCEPTED": "Accepté",
+        "ACCEPTED_SHORT": "Acc.",
+        "ANALYTIC": {
+            "DAYS": "Journées",
+            "HEADER": "Analyse des congés",
+            "HEADER_SICK": "Maladie",
+            "HEADER_VACATION": "Congé",
+            "SICK_DAYS": "Maladie",
+            "SICK_DAYS_PLANNED": "Jours de maladie prévus",
+            "VACATION_PLANNED": "Congé prévu",
+            "VACATION_PLANNED_REMAINING": "Congé restant",
+            "VACATION_REMAINING_PREV_YEAR": "Congé restant année préc.",
+            "VACATION_SPECIAL_PLANNED": "Congé special prévu",
+            "VACATION_SPECIAL_TAKEN": "Congé special pris",
+            "VACATION_TAKEN": "Congé pris",
+            "VACATION_TOTAL": "Droit aux congés",
+            "VACATION_TOTAL_PLUS_PREV": "Droit au congé"
+        },
+        "CARD_ANALYTIC": "aperçu",
+        "CARD_CALENDAR": "Agenda",
+        "CARD_VACATION": "Congé  maladie  jour férié",
+        "DURATION": "Durée (d)",
+        "HEADER": "Congé / maladie",
+        "TYPE": "Type",
+        "TYPE_HOLIDAY": "Jour férié",
+        "TYPE_HOLIDAY_SHORT": "JF",
+        "TYPE_SICK": "Maladie",
+        "TYPE_SICK_SHORT": "M",
+        "TYPE_SPECIAL_VACATION": "Congé exceptionnel",
+        "TYPE_SPECIAL_VACATION_SHORT": "CE",
+        "TYPE_VACATION": "Congé",
+        "TYPE_VACATION_SHORT": "C",
+        "YEAR": "Année"
+    },
+    "TIMECLOCK": {
+        "INCOMPLETE_HIDE": "Masquer les entrées incomplètes",
+        "INCOMPLETE_SHOW": "Afficher les saisies incomplètes",
+        "INCOMPLETE_WARNING": "Il y a des saisies ouvertes dans le passé. Vérifier et complèter ces saisies.",
+        "NOTE": "Note",
+        "OFFSITE_START": "Début de déplacement",
+        "OFFSITE_STOP": "Fin de déplacement",
+        "PAUSE_START": "Début de pause",
+        "PAUSE_STOP": "Fin de pause",
+        "TYPE": "Type",
+        "TYPE_OFFSITE": "Déplacement",
+        "TYPE_PAUSE": "Pause",
+        "TYPE_WORK": "Temps de travail",
+        "WORK_HOURS": "Temps de travail",
+        "WORK_HOURS_TIME": "Temps de travail jusqu’à",
+        "WORK_START": "Arrivée",
+        "WORK_STOP": "Départ"
+    }
+}

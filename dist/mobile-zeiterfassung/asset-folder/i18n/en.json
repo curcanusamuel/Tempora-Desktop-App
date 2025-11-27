@@ -1,0 +1,182 @@
+{
+    "ALERT": {
+        "HOUR": {
+            "DELETE": "Delete the following entry of working hours?",
+            "FEE_RECORD_EXISTS": "This time entry cannot be modified, since it is already included as a time-based fee in a contract.",
+            "NEW_GROUP": "Title of the new group?"
+        },
+        "LOGIN": {
+            "INCOMPATIBLE": "This version of the mobile time recording is not compatible with your PROJEKT PRO version.\rGo to 'Help' and 'Check for update' to install the required version of the mobile time recording.\rIf this does not lead to success, contact PROJEKT PRO support to analyze the problem.",
+            "INVALID_CREDENTIALS": "Provided user name and password are incorrect! Check your entry.",
+            "LOGIN_NOT_ACTIVATED": "The user’s login is not activated in PROJEKT PRO.",
+            "MISSING_LICENSE": "You do not have the required PRO controlling license in PROJEKT PRO.",
+            "NETWORK_ERROR": "A network error has occurred.",
+            "NO_STAFF_RECORD": "The user is not entered as an employee in PRO controlling.",
+            "UNKNOWN_ERROR": "There was an error while logging in. Please try again."
+        },
+        "SHARED": {
+            "CANCEL_BUTTON": "Cancel",
+            "ERROR": {
+                "LOADING": "An error occurred while loading data. Repeat the process. If this repeats, check your Internet and network connections. If problems persist, contact PROJEKT PRO support.",
+                "LOCKED": "This data record is currently being used by another user.",
+                "NETWORK": "An error has occurred. Please check your internet and network connections.",
+                "UNKNOWN": "An error has occurred."
+            },
+            "OK_BUTTON": "OK"
+        },
+        "SHORTFALL": {
+            "ADD_FORBIDDEN": "You do not have the required authorizations to enter holiday or sick leave entries. Check the settings in PRO controlling or ask your PROJEKT PRO system administrator.",
+            "DELETE_CONFIRM": "Delete",
+            "DELETE_FORBIDDEN": "You are not authorized to delete holiday and/or sick leave entries. Please check settings in PRO controlling or ask the office owner."
+        },
+        "TIMECLOCK": {
+            "DELETE": "Delete entry?"
+        }
+    },
+    "ANALYTIC": {
+        "DAILY": {
+            "DAILY_TARGET": "Daily objective",
+            "DIFFERENCE": "Balance",
+            "ERROR_DIFFERENCE": "Time of project differs from working time",
+            "HEADER": "Daily report",
+            "HOURS": "Hours",
+            "OVERTIME": "Overtime hours",
+            "PROJECT_HOURS": "Time of project",
+            "WORK_HOURS": "Working time"
+        },
+        "MEMBER": {
+            "HEADER": "Monthly/yearly report",
+            "OVERTIME_DAY": "Overtime hours (day)",
+            "OVERTIME_MONTH": "Overtime hours (month)",
+            "OVERTIME_WITHOUT_TOLERANCE": "without deduction of tolerance of overtime hours",
+            "OVERTIME_WITH_TOLERANCE": "with deduction of tolerance of overtime hours",
+            "OVERTIME_YEAR": "Overtime (year)",
+            "VACATION_REMAINING": "Remaining days of holiday to the present day"
+        }
+    },
+    "HOME": {
+        "ANALYTIC": "Overview",
+        "CHANGELOG": "Release notes",
+        "FOOTER": "PROJEKT PRO mobile time recording - Version {{version}} | Account: {{username}}",
+        "HELP": "Help",
+        "HOUR": "Time of project",
+        "LICENSES": "Open source licenses",
+        "LOGOUT": "Log out",
+        "NAV_SHORTFALL": "Holiday",
+        "NAV_TIME": "Time recording",
+        "SUPPORT": "Support",
+        "TIMECLOCK": "Working time",
+        "TIMECLOCK_CALENDAR": "Calendar",
+        "VERSION": "Version"
+    },
+    "HOUR": {
+        "ADD_AND_NEXT": "Add and Next",
+        "CONTINUE": "Continue",
+        "CUSTOMER": "Principal",
+        "FACTOR": "Factor",
+        "FEE": "Time-based fee",
+        "FEE_SHORT": "TB fee",
+        "GROUP": "Group",
+        "GROUP_NEW": "new...",
+        "HISTORY": "Last entries",
+        "HOMEOFFICE": "Home office",
+        "HOMEOFFICE_DAY": "Home office day",
+        "HOMEOFFICE_DISABLE": "Disable home office",
+        "HOMEOFFICE_ENABLE": "Activate home office",
+        "HOMEOFFICE_SHORT": "H/O",
+        "ORDER": "Construction contract",
+        "PERCENT": "Percentage",
+        "POSITION": "Perf.ph.",
+        "PROJECT": "Project",
+        "SAVE_AND_NEXT": "Save and next",
+        "TRAVEL": "Business trip"
+    },
+    "LOGIN": {
+        "HELP": "Problems registering?",
+        "LOGIN_BTN": "Login",
+        "PASSWORD": "Password",
+        "USERNAME": "User name"
+    },
+    "PWA": {
+        "INSTALL_BUTTON": "Install web time recording",
+        "IOS_TEXT_1": "Click the icon to start the installation.",
+        "IOS_TEXT_2": "Then select „Go to Home screen“ to complete the process.",
+        "UPDATE_MESSAGE": "New version is available on the server. Do you want to update now?"
+    },
+    "SHARED": {
+        "ADD": "Add",
+        "CANCEL": "Cancel",
+        "DATE": "Date",
+        "DELETE": "Delete",
+        "DESCRIPTION": "Description",
+        "DUPLICATE": "Duplicate",
+        "DURATION": "Duration",
+        "DURATION_HOUR": "Duration (h)",
+        "EDIT": "Work on",
+        "END": "End",
+        "LOADING": "Loading…",
+        "MEMBER": "Staff member",
+        "NO_RECORDS": "No records found",
+        "SAVE": "Save",
+        "SEARCH": "Search",
+        "SEARCH_NO_RESULTS": "No options found",
+        "START": "Start",
+        "TIMEPICKER": {
+            "CANCEL": "Cancel",
+            "SET": "Set"
+        }
+    },
+    "SHORTFALL": {
+        "ACCEPTED": "Approved",
+        "ACCEPTED_SHORT": "Appr.",
+        "ANALYTIC": {
+            "DAYS": "Days",
+            "HEADER": "Analysis of holidays",
+            "HEADER_SICK": "Sick leave",
+            "HEADER_VACATION": "Holiday",
+            "SICK_DAYS": "Sick days",
+            "SICK_DAYS_PLANNED": "Planned sick days",
+            "VACATION_PLANNED": "Planned holiday",
+            "VACATION_PLANNED_REMAINING": "Remaining days of holiday",
+            "VACATION_REMAINING_PREV_YEAR": "Remaining of prev. year",
+            "VACATION_SPECIAL_PLANNED": "Planned special leave",
+            "VACATION_SPECIAL_TAKEN": "Special leave taken until now",
+            "VACATION_TAKEN": "Holiday taken until now",
+            "VACATION_TOTAL": "Holiday entitlement (year)",
+            "VACATION_TOTAL_PLUS_PREV": "Holiday entitlement"
+        },
+        "CARD_ANALYTIC": "Overview",
+        "CARD_CALENDAR": "Calendar",
+        "CARD_VACATION": "Holiday  sick leave  bank holiday",
+        "DURATION": "Duration (d)",
+        "HEADER": "Holiday / sick leave",
+        "TYPE": "Type",
+        "TYPE_HOLIDAY": "Bank holiday",
+        "TYPE_HOLIDAY_SHORT": "B/H",
+        "TYPE_SICK": "Sick leave",
+        "TYPE_SICK_SHORT": "S/L",
+        "TYPE_SPECIAL_VACATION": "Special leave",
+        "TYPE_SPECIAL_VACATION_SHORT": "S/L",
+        "TYPE_VACATION": "Holiday",
+        "TYPE_VACATION_SHORT": "H",
+        "YEAR": "Year"
+    },
+    "TIMECLOCK": {
+        "INCOMPLETE_HIDE": "Hide incomplete entries",
+        "INCOMPLETE_SHOW": "Show incomplete entries",
+        "INCOMPLETE_WARNING": "There are incomplete entries in the past. Check and complete these entries.",
+        "NOTE": "Note",
+        "OFFSITE_START": "Start of off-site work",
+        "OFFSITE_STOP": "End of off-site work",
+        "PAUSE_START": "Start of break",
+        "PAUSE_STOP": "End of break",
+        "TYPE": "Type",
+        "TYPE_OFFSITE": "Off-site work",
+        "TYPE_PAUSE": "Break",
+        "TYPE_WORK": "Working time",
+        "WORK_HOURS": "Working time",
+        "WORK_HOURS_TIME": "Working time until",
+        "WORK_START": "Start of work",
+        "WORK_STOP": "End of work"
+    }
+}
